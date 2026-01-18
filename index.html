@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pemesanan Perlengkapan PSB Santri Baru</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            padding: 50px 40px;
+            max-width: 600px;
+            width: 100%;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 15px;
+            font-size: 28px;
+        }
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 25px;
+            font-size: 16px;
+        }
+        .info-box {
+            background: #d1ecf1;
+            border-left: 4px solid #0c5460;
+            padding: 15px 20px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            color: #0c5460;
+            line-height: 1.6;
+        }
+        .info-box strong {
+            color: #062a30;
+        }
+        .link-container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .link-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 12px;
+            padding: 25px;
+            text-decoration: none;
+            color: white;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+        }
+        .link-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.5);
+        }
+        .link-number {
+            font-size: 14px;
+            opacity: 0.9;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+        .link-title {
+            font-size: 20px;
+            font-weight: bold;
+            line-height: 1.4;
+        }
+        .link-arrow {
+            float: right;
+            font-size: 24px;
+            line-height: 1;
+        }
+        footer {
+            margin-top: 40px;
+            text-align: center;
+            color: #999;
+            font-size: 14px;
+        }
+        @media (max-width: 480px) {
+            .container {
+                padding: 30px 25px;
+            }
+            h1 {
+                font-size: 24px;
+            }
+            .link-title {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🛍️ Pemesanan Perlengkapan PSB</h1>
+        <p class="subtitle">Silakan pilih jenjang untuk melakukan pemesanan perlengkapan santri baru</p>
+        
+        <div class="info-box">
+            <strong>ℹ️ Informasi:</strong> Pastikan Anda telah mengetahui daftar perlengkapan yang dibutuhkan sesuai jenjang. Isi formulir pemesanan dengan <strong>lengkap dan benar</strong>.
+        </div>
+        
+        <div class="link-container">
+            <a href="#" class="link-card" id="link1">
+                <div class="link-number">Jenjang 1</div>
+                <div class="link-title">
+                    Pemesanan Perlengkapan Jenjang Ula
+                    <span class="link-arrow">→</span>
+                </div>
+            </a>
+            <a href="#" class="link-card" id="link2">
+                <div class="link-number">Jenjang 2</div>
+                <div class="link-title">
+                    Pemesanan Perlengkapan Jenjang Wustha
+                    <span class="link-arrow">→</span>
+                </div>
+            </a>
+            <a href="#" class="link-card" id="link3">
+                <div class="link-number">Jenjang 3</div>
+                <div class="link-title">
+                    Pemesanan Perlengkapan Jenjang Ulya
+                    <span class="link-arrow">→</span>
+                </div>
+            </a>
+        </div>
+        <footer>
+            © 2025 - Sistem Pemesanan Perlengkapan PSB Santri Baru
+        </footer>
+    </div>
+    
+    <script>
+        // URL untuk pemesanan perlengkapan masing-masing jenjang
+        // Ganti dengan URL formulir pemesanan yang sesuai
+        document.getElementById('link1').href = 'https://script.google.com/macros/s/AKfycbxHB3muZ2aQAXGYUszxIvHp7CFssZrEXHJB69rE7zszwcbmnvIHLKi8Hh6cxQWuCeSH1w/exec';
+        document.getElementById('link2').href = 'https://script.google.com/macros/s/AKfycbyR2MDTIeuY_6_Kpc4N9kgBMO9-UxU2wvb9gLYH9QI1ec7S8RbeTfVZLAd-C9kMHWrL/exec';
+        document.getElementById('link3').href = 'https://script.google.com/macros/s/AKfycbxpoLhi3fOP10dG5Mcszrc5-G2psQc_o0wdbkknGFMgTW0IajsIj1x3U-dmMX_1cePCrg/exec';
+    </script>
+</body>
+</html>
